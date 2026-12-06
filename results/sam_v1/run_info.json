@@ -1,0 +1,16 @@
+{
+  "criado_utc": "2026-12-05T04:19:12.273949+00:00",
+  "ultralytics": "8.4.227",
+  "torch": "2.14.1+cu130",
+  "python": "3.13.16",
+  "gpu": "Tesla T4",
+  "yolo_pesos": "/content/drive/MyDrive/projeto_pluma/outputs/yolo_runs/v1_yolov8n/weights/best.pt",
+  "sam_pesos": "sam_b.pt",
+  "conf_yolo": 0.25,
+  "imgsz_yolo": 640,
+  "regra_caixa": "maior confiança por quadro",
+  "reprovadas": [],
+  "n_quadros": 168,
+  "n_validas": 168,
+  "convencoes": "pixels, origem no canto superior esquerdo, y para baixo; angulo positivo = para cima"
+}

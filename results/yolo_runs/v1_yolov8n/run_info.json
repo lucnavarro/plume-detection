@@ -1,0 +1,42 @@
+{
+  "criado_utc": "2026-12-02T02:17:52.556914Z",
+  "ultralytics": "8.4.225",
+  "torch": "2.14.1+cu130",
+  "python": "3.13.16",
+  "gpu": "Tesla T4",
+  "config_treino": {
+    "model": "yolov8n.pt",
+    "imgsz": 640,
+    "epochs": 60,
+    "batch": 8,
+    "seed": 0,
+    "deterministic": true,
+    "fliplr": 0.0,
+    "flipud": 0.0,
+    "degrees": 0.0,
+    "scale": 0.3,
+    "translate": 0.1,
+    "mosaic": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.3,
+    "patience": 20,
+    "workers": 2
+  },
+  "pesos": "/content/drive/MyDrive/projeto_pluma/outputs/yolo_runs/v1_yolov8n/weights/best.pt",
+  "divisao": "blocos temporais: train 0-20s, val 21-27s, test 28-35.6s (guarda de 1s)",
+  "metricas": {
+    "val": {
+      "precision": 0.9982632251119582,
+      "recall": 1.0,
+      "mAP50": 1.0,
+      "mAP50_95": 0.9408531424571029
+    },
+    "test": {
+      "precision": 0.9986657776808222,
+      "recall": 1.0,
+      "mAP50": 1.0,
+      "mAP50_95": 0.9503090534617371
+    }
+  }
+}

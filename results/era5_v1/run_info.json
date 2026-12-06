@@ -1,0 +1,29 @@
+{
+  "criado_utc": "2026-12-05T04:47:48.047972+00:00",
+  "python": "3.13.18",
+  "cdsapi": "?",
+  "produto": "ERA5 hourly data on single levels (reanalysis-era5-single-levels)",
+  "variaveis": {
+    "u10": "m/s, 10 m, + leste",
+    "v10": "m/s, 10 m, + norte",
+    "t2m": "K -> °C, 2 m"
+  },
+  "resolucao_espacial_graus": [
+    0.25,
+    0.25
+  ],
+  "resolucao_temporal": "horária",
+  "local_referencia": "São Petersburgo, Rússia (ponto de referência arbitrário)",
+  "lat": 59.94,
+  "lon": 30.31,
+  "data_referencia": "2021-01-11",
+  "area_NWSE": [
+    60.44,
+    29.81,
+    59.44,
+    30.81
+  ],
+  "metodo": "interpolação bilinear espacial no ponto; hora nativa (sem interpolação temporal)",
+  "hora_exemplo_utc": 12,
+  "aviso": "Local e data da filmagem desconhecidos: referência hipotética, demonstração do método."
+}

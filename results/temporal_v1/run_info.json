@@ -1,0 +1,29 @@
+{
+  "criado_utc": "2026-12-05T04:33:53.238652+00:00",
+  "python": "3.13.18",
+  "opencv": "4.14.0",
+  "colunas_px": [
+    1000,
+    1300,
+    1600,
+    1850
+  ],
+  "flow_scale": 0.5,
+  "escala_m_por_px": null,
+  "flow_params": "Farneback pyr=0.5 levels=4 win=25 iter=3 poly_n=5 poly_sigma=1.1; mediana dentro de (mascara_t & mascara_t+1)",
+  "n_quadros": 168,
+  "segmentos": {
+    "0": {
+      "min": 0.0,
+      "max": 19.8
+    },
+    "1": {
+      "min": 21.0,
+      "max": 26.8
+    },
+    "2": {
+      "min": 28.0,
+      "max": 35.4
+    }
+  }
+}

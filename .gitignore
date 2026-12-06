@@ -1,0 +1,17 @@
+# vídeo e quadros: o vídeo não é nosso (YouTube); reconstrua com os scripts
+data/raw/
+data/frames/
+data/dataset/images/
+pluma_yolo/
+pluma_yolo.zip
+# pesos grandes baixados automaticamente
+sam_b.pt
+RealESRGAN_x4plus.pth
+# segredos
+.cdsapirc
+*.key
+.env
+# lixo
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

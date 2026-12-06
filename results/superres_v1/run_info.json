@@ -1,0 +1,20 @@
+{
+  "criado_utc": "2026-12-05T04:59:01.442414+00:00",
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "ultralytics": "8.4.227",
+  "spandrel": "0.4.2",
+  "modelo_sr": "RealESRGAN_x4plus",
+  "url_pesos": "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth",
+  "fatores": [
+    4,
+    8
+  ],
+  "jpeg_quality": 95,
+  "reducao": "cv2.INTER_AREA",
+  "ampliacao_sem_sr": "cv2.INTER_CUBIC",
+  "n_quadros_teste": 38,
+  "deteccao": "YOLO val, imgsz=640, conf=0.001, iou=0.6, split=test",
+  "segmentacao": "YOLO conf=0.25 (maior confiança) -> SAM sam_b; IoU vs máscara HR do notebook 03",
+  "aviso": "Um só vídeo, uma só cena; as máscaras de referência são propostas do SAM, não verdade absoluta."
+}
