@@ -1,5 +1,4 @@
-"""Converte anotações COCO (export Roboflow) para YOLO (classe 0 = pluma).
-A divisão vem de data/dataset/splits.csv (blocos temporais); o split do export é só conferido."""
+"""Converte as anotações do Roboflow (COCO) pro formato do YOLO (classe 0 = pluma)."""
 import json, re, csv, pathlib, argparse
 ap = argparse.ArgumentParser()
 ap.add_argument("--coco", default="data/annotations_coco_roboflow")

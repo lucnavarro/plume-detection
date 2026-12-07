@@ -1,4 +1,4 @@
-"""Extrai quadros a FPS fixo e registra o instante (s) de cada um. O original nunca é alterado."""
+"""Tira quadros do vídeo a 5 fps e guarda o instante (em s) de cada um."""
 import subprocess, csv, pathlib, argparse
 ap = argparse.ArgumentParser()
 ap.add_argument("--video", default="data/raw/fumaca_original.mp4")

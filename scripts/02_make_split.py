@@ -1,5 +1,5 @@
-"""Divisão treino/val/teste em BLOCOS TEMPORAIS contíguos com intervalos de guarda.
-Há uma só sequência; sortear quadros vazaria informação (quadros quase idênticos)."""
+"""Divide os quadros em treino/val/teste por blocos de tempo, com 1 s de folga entre eles.
+Como é um vídeo só, sortear quadros deixaria quadros quase iguais em treino e teste."""
 import csv, shutil, pathlib, argparse, yaml
 ap = argparse.ArgumentParser()
 ap.add_argument("--frames", default="data/frames")

@@ -1,5 +1,4 @@
-"""Monta pluma_yolo.zip (imagens + rótulos + splits) para enviar ao Google Drive e usar nos notebooks.
-Pré-requisito: scripts 01, 02 e 03 já executados (precisa de data/dataset/images e data/dataset/labels)."""
+"""Monta o pluma_yolo.zip que vai pro Drive (depende dos scripts 01, 02 e 03)."""
 import pathlib, shutil, argparse
 ap = argparse.ArgumentParser()
 ap.add_argument("--dataset", default="data/dataset")
