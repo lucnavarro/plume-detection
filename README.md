@@ -79,6 +79,6 @@ O YOLO detectou os 38 quadros em todas as versões. A diferença de mAP50-95 é 
 
 ## Ferramentas
 
-Roboflow, Google Colab, Ultralytics (YOLOv8 e SAM), Real-ESRGAN (via spandrel), API do Copernicus CDS e OpenCV. Também usamos IA como apoio na organização e no código.
+Roboflow, Google Colab, Ultralytics (YOLOv8 e SAM), Real-ESRGAN (via spandrel), API do Copernicus CDS e OpenCV.
 
 O vídeo é de *desert wind* (YouTube), usado só pra fins acadêmicos. Dados do ERA5: Copernicus Climate Change Service.
