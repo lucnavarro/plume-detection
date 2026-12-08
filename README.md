@@ -6,6 +6,8 @@ Lucas Ribeiro Navarro e Gianlucca Portelo Magnusse Vidotto
 
 A ideia é detectar a pluma de fumaça de uma chaminé em um vídeo de câmera fixa, segmentar, ver como ela muda ao longo do tempo e comparar a direção com o vento do ERA5.
 
+**Apresentação em vídeo (YouTube):** [Assistir à apresentação do projeto (3 min)](https://youtu.be/1C50OBrT-gg)
+
 ## Vídeo
 
 Usamos um vídeo do YouTube: https://youtu.be/aYOEZA0dhCg (canal *desert wind*, publicado em 11/01/2021). Ele não está no repositório porque não é nosso. Para baixar:
